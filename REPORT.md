@@ -4,7 +4,7 @@
 **Преподаватель:** Лукашин А. А.
 **Суперкомпьютер:** СКЦ «Политехнический», `login1.hpc.spbstu.ru`
 **Код:** https://github.com/adhamjon-qurbonboyev/34-BFS
-**Скринкаст:** *(ссылка на видео)*
+**Скринкаст (запуск всех 4 реализаций):** https://drive.google.com/file/d/1oOYJn7EITAGGWGoFCybOLg7HZZ-hp5b4/view?usp=sharing
 
 ---
 
