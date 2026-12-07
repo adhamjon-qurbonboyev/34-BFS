@@ -1,0 +1,17 @@
+# исполняемые файлы (собираются командой make)
+bfs/gen_graph
+bfs/bfs_seq
+bfs/bfs_pthreads
+bfs/bfs_openmp
+bfs/bfs_mpi
+*.o
+
+# большие и временные данные (генерируются заново)
+*.bin
+*.ans
+*.d
+*.tmp
+bfs/tests/tests.txt
+__pycache__/
+bfs2n-*.out
+scaling-*.out
